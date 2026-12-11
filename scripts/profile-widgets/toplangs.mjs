@@ -30,7 +30,7 @@ export function renderTopLangs({ login, langTotals }, maxLangs = 6) {
     color: v.color || FALLBACK_COLORS[i % FALLBACK_COLORS.length],
   }));
   const otherSize = sorted.slice(maxLangs).reduce((sum, [, v]) => sum + v.size, 0);
-  const segments = otherSize > 0 ? [...top, { name: 'Other', size: otherSize, color: theme.barBg }] : top;
+  const segments = otherSize > 0 ? [...top, { name: 'Other', size: otherSize, color: '#5a5878' }] : top;
 
   let cumulative = 0;
   const arcs = segments.map((seg) => {
