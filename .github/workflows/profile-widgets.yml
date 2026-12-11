@@ -22,17 +22,24 @@ jobs:
         with:
           node-version: 20
 
-      - name: Generate widget SVGs
+      - name: Generate stats/streak/langs/activity SVGs
         run: node scripts/profile-widgets/index.mjs
         env:
           GITHUB_USERNAME: barada02
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate snake.svg
+        uses: Platane/snk@v3
+        with:
+          github_user_name: barada02
+          outputs: |
+            dist/snake.svg
+            dist/snake-dark.svg?palette=github-dark
 
       - name: Push widgets to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
-          keep_files: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
