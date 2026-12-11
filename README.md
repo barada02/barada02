@@ -38,12 +38,6 @@
 
 </div>
 
-## 🛠 Skills & Technologies
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/barada02/barada02/output/skills.svg" alt="Skills & Technologies" />
-</div>
-
 ## 💻 Top Languages
 
 <table>
