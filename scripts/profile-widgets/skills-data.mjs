@@ -10,9 +10,9 @@ export const skillCategories = [
     items: ['PyTorch', 'TensorFlow', 'OpenCV', 'Kaggle', 'Hugging Face'],
   },
   {
-    name: 'Frontend',
+    name: 'Web Tech',
     accent: '#a9fef7',
-    items: ['React', 'React Native', 'Flutter', 'HTML5', 'CSS3'],
+    items: ['React', 'React Native', 'Flutter', 'HTML5', 'CSS3', 'Express', 'FastAPI'],
   },
   {
     name: 'Data & Cloud',
@@ -22,6 +22,6 @@ export const skillCategories = [
   {
     name: 'Tools',
     accent: '#51e5a8',
-    items: ['VS Code', 'GraphQL', 'Terraform', 'FastAPI'],
+    items: ['VS Code', 'GraphQL', 'Terraform'],
   },
 ];

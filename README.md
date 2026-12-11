@@ -71,6 +71,8 @@
 
 <img src="https://raw.githubusercontent.com/barada02/barada02/output/activity-graph.svg" alt="Activity Graph" />
 
+<img src="https://raw.githubusercontent.com/barada02/barada02/output/monthly-line.svg" alt="Monthly Contributions" />
+
 </div>
 
   <h2> Connect with Me</h2>
