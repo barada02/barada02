@@ -203,7 +203,7 @@
 <table>
   <tr>
     <td align="center">
-      <img width="100%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=barada02&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
+      <img width="100%" src="https://raw.githubusercontent.com/barada02/barada02/output/stats.svg" alt="GitHub Stats" />
     </td>
     <td align="center" rowspan="2">
       <img src="ghibili.gif" width="400" alt="Ghibli Animation" />
@@ -211,7 +211,7 @@
   </tr>
   <tr>
     <td align="center">
-      <img width="100%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=barada02&layout=compact&theme=radical&hide_border=true&langs_count=10" alt="Top Languages" />
+      <img width="100%" src="https://raw.githubusercontent.com/barada02/barada02/output/top-langs.svg" alt="Top Languages" />
     </td>
   </tr>
 </table>
@@ -220,14 +220,15 @@
   
 ## 🔥 GitHub Streak
 
-<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats-kappa-lilac.vercel.app?user=barada02" alt="GitHub Streak" /></a>
+<img src="https://raw.githubusercontent.com/barada02/barada02/output/streak.svg" alt="GitHub Streak" />
 
 </div>
 
 <div align="center">
   
 ## 📈 Contribution Graph
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=barada02&theme=github-compact&hide_border=trute)](https://github.com/barada02)
+
+<img src="https://raw.githubusercontent.com/barada02/barada02/output/activity-graph.svg" alt="Activity Graph" />
 
 </div>
 

@@ -1,0 +1,38 @@
+name: Generate Profile Widgets
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate widget SVGs
+        run: node scripts/profile-widgets/index.mjs
+        env:
+          GITHUB_USERNAME: barada02
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push widgets to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_files: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
