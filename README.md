@@ -198,20 +198,15 @@
 
 </div>
   
-## 📊 GitHub Statistics
+## 💻 Top Languages
 
 <table>
   <tr>
     <td align="center">
-      <img width="100%" src="https://raw.githubusercontent.com/barada02/barada02/output/stats.svg" alt="GitHub Stats" />
-    </td>
-    <td align="center" rowspan="2">
-      <img src="ghibili.gif" width="400" alt="Ghibli Animation" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
       <img width="100%" src="https://raw.githubusercontent.com/barada02/barada02/output/top-langs.svg" alt="Top Languages" />
+    </td>
+    <td align="center">
+      <img src="ghibili.gif" width="400" alt="Ghibli Animation" />
     </td>
   </tr>
 </table>
