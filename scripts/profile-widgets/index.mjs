@@ -4,6 +4,8 @@ import { renderStats } from './stats.mjs';
 import { renderTopLangs } from './toplangs.mjs';
 import { renderStreak, computeStreaks } from './streak.mjs';
 import { renderActivity } from './activity.mjs';
+import { renderSkills } from './skills.mjs';
+import { skillCategories } from './skills-data.mjs';
 
 const login = process.env.GITHUB_USERNAME;
 const token = process.env.GH_TOKEN;
@@ -39,9 +41,10 @@ async function main() {
     writeFile('dist/top-langs.svg', renderTopLangs({ login, langTotals: repoStats.langTotals })),
     writeFile('dist/streak.svg', renderStreak({ login, firstDay: days[0]?.date, streaks })),
     writeFile('dist/activity-graph.svg', renderActivity({ login, weeks: lastYearWindow.contributionCalendar.weeks })),
+    writeFile('dist/skills.svg', renderSkills({ login, categories: skillCategories })),
   ]);
 
-  console.log('Generated stats.svg, top-langs.svg, streak.svg, activity-graph.svg');
+  console.log('Generated stats.svg, top-langs.svg, streak.svg, activity-graph.svg, skills.svg');
 }
 
 main().catch((err) => {
