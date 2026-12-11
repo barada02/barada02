@@ -1,10 +1,10 @@
 import { escapeXml } from './svg.mjs';
 import { theme } from './theme.mjs';
-import { monthlyTotals, smoothPath } from './chart-utils.mjs';
+import { currentMonthDays, smoothPath } from './chart-utils.mjs';
 
-const MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
-export function renderMonthlyLine({ login, weeks }) {
+export function renderMonthlyLine({ login, weeks, now = new Date() }) {
   const width = 760;
   const height = 260;
   const left = 35;
@@ -14,21 +14,27 @@ export function renderMonthlyLine({ login, weeks }) {
   const chartWidth = width - left - right;
   const chartHeight = height - top - bottom;
 
-  const totals = monthlyTotals(weeks);
-  const max = Math.max(1, ...totals.map((t) => t.total));
-  const niceMax = Math.ceil(max / 50) * 50 || 50;
-  const stepX = totals.length > 1 ? chartWidth / (totals.length - 1) : 0;
+  const days = currentMonthDays(weeks, now);
+  const max = Math.max(1, ...days.map((d) => d.contributionCount));
+  const niceMax = Math.ceil(max / 5) * 5 || 5;
+  const stepX = days.length > 1 ? chartWidth / (days.length - 1) : 0;
 
-  const points = totals.map((t, i) => ({
+  const points = days.map((d, i) => ({
     x: left + i * stepX,
-    y: top + chartHeight - (t.total / niceMax) * chartHeight,
-    key: t.key,
-    total: t.total,
+    y: top + chartHeight - (d.contributionCount / niceMax) * chartHeight,
+    date: d.date,
+    count: d.contributionCount,
   }));
 
-  const line = smoothPath(points);
+  const line = points.length > 1
+    ? smoothPath(points)
+    : points.length === 1
+      ? `M ${points[0].x.toFixed(1)} ${points[0].y.toFixed(1)}`
+      : '';
   const baseline = top + chartHeight;
-  const area = `${line} L ${points[points.length - 1].x.toFixed(1)} ${baseline} L ${points[0].x.toFixed(1)} ${baseline} Z`;
+  const area = points.length > 1
+    ? `${line} L ${points[points.length - 1].x.toFixed(1)} ${baseline} L ${points[0].x.toFixed(1)} ${baseline} Z`
+    : '';
 
   const gridLines = [0, 0.25, 0.5, 0.75, 1]
     .map((f) => {
@@ -39,16 +45,20 @@ export function renderMonthlyLine({ login, weeks }) {
     })
     .join('');
 
-  const monthLabels = points
-    .map((p) => {
-      const month = MONTH_NAMES[Number(p.key.slice(5, 7)) - 1];
-      return `<text x="${p.x.toFixed(1)}" y="${height - 12}" text-anchor="middle" class="axis">${month}</text>`;
+  const labelStep = Math.max(1, Math.ceil(points.length / 10));
+  const dayLabels = points
+    .map((p, i) => {
+      if (i % labelStep !== 0 && i !== points.length - 1) return '';
+      const dayNum = Number(p.date.slice(8, 10));
+      return `<text x="${p.x.toFixed(1)}" y="${height - 12}" text-anchor="middle" class="axis">${dayNum}</text>`;
     })
     .join('');
 
   const dots = points
-    .map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3" fill="${theme.text}"><title>${escapeXml(p.key)}: ${p.total} contributions</title></circle>`)
+    .map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3" fill="${theme.text}"><title>${escapeXml(p.date)}: ${p.count} contributions</title></circle>`)
     .join('');
+
+  const monthName = MONTH_NAMES[now.getUTCMonth()];
 
   return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
   <style>
@@ -62,10 +72,10 @@ export function renderMonthlyLine({ login, weeks }) {
     </linearGradient>
   </defs>
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="10" fill="${theme.bg}"/>
-  <text x="25" y="35" class="title">${escapeXml(login)}'s Monthly Contributions</text>
+  <text x="25" y="35" class="title">${escapeXml(login)}'s ${escapeXml(monthName)} Contributions</text>
   ${gridLines}
-  ${monthLabels}
-  <path d="${area}" fill="url(#monthlyArea)" stroke="none" />
+  ${dayLabels}
+  ${area ? `<path d="${area}" fill="url(#monthlyArea)" stroke="none" />` : ''}
   <path d="${line}" fill="none" stroke="${theme.text}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
   ${dots}
 </svg>`;

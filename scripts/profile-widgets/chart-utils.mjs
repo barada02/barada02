@@ -1,3 +1,18 @@
+export function currentMonthDays(weeks, now = new Date()) {
+  const year = now.getUTCFullYear();
+  const month = now.getUTCMonth();
+  const days = [];
+  for (const week of weeks) {
+    for (const day of week.contributionDays) {
+      const d = new Date(`${day.date}T00:00:00Z`);
+      if (d.getUTCFullYear() === year && d.getUTCMonth() === month) {
+        days.push(day);
+      }
+    }
+  }
+  return days.sort((a, b) => (a.date < b.date ? -1 : 1));
+}
+
 export function monthlyTotals(weeks) {
   const map = new Map();
   for (const week of weeks) {
