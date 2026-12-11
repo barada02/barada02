@@ -15,7 +15,7 @@ export const skillCategories = [
     items: ['React', 'React Native', 'Flutter', 'HTML5', 'CSS3'],
   },
   {
-    name: 'Databases & Cloud',
+    name: 'Data & Cloud',
     accent: '#7c83fd',
     items: ['MongoDB', 'MySQL', 'SQL Server', 'SQLite', 'Firebase', 'GCP', 'Cloud Run'],
   },
