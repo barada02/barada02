@@ -1,0 +1,33 @@
+<svg width="480" height="150" viewBox="0 0 480 150" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fe428e; }
+    .text { font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; }
+    .bold { font-weight: 600; }
+    .big { font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8d847; }
+    .small { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; opacity: 0.75; }
+  </style>
+  <rect x="0.5" y="0.5" width="479" height="149" rx="10" fill="#141321"/>
+  <text x="25" y="35" class="title">barada02&apos;s GitHub Streak</text>
+  
+  <line x1="160" y1="50" x2="160" y2="140" stroke="#2b2b40" />
+  <line x1="320" y1="50" x2="320" y2="140" stroke="#2b2b40" />
+  
+  <g transform="translate(0, 0)">
+    <text x="80" y="95" text-anchor="middle" class="big">9.2k</text>
+    <text x="80" y="118" text-anchor="middle" class="text">Total Contributions</text>
+    <text x="80" y="136" text-anchor="middle" class="small">Jan 1, 2024 - Present</text>
+  </g>
+  
+  <g transform="translate(160, 0)">
+    <text x="80" y="95" text-anchor="middle" class="big">9</text>
+    <text x="80" y="118" text-anchor="middle" class="text">Current Streak 🔥</text>
+    <text x="80" y="136" text-anchor="middle" class="small">Dec 4, 2026 - Present</text>
+  </g>
+  
+  <g transform="translate(320, 0)">
+    <text x="80" y="95" text-anchor="middle" class="big">32</text>
+    <text x="80" y="118" text-anchor="middle" class="text">Longest Streak</text>
+    <text x="80" y="136" text-anchor="middle" class="small">Oct 9, 2026 - Nov 9, 2026</text>
+  </g>
+  
+</svg>

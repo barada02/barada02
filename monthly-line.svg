@@ -1,0 +1,24 @@
+<svg width="760" height="260" viewBox="0 0 760 260" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fe428e; }
+    .axis { font: 400 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; opacity: 0.65; }
+  </style>
+  <defs>
+    <linearGradient id="monthlyArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fe428e" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#fe428e" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="259" rx="10" fill="#141321"/>
+  <text x="25" y="35" class="title">barada02's December Contributions</text>
+  <line x1="35" y1="225.0" x2="715" y2="225.0" stroke="#a9fef7" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      <text x="721" y="228.0" class="axis">0</text><line x1="35" y1="182.5" x2="715" y2="182.5" stroke="#a9fef7" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      <text x="721" y="185.5" class="axis">13</text><line x1="35" y1="140.0" x2="715" y2="140.0" stroke="#a9fef7" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      <text x="721" y="143.0" class="axis">25</text><line x1="35" y1="97.5" x2="715" y2="97.5" stroke="#a9fef7" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      <text x="721" y="100.5" class="axis">38</text><line x1="35" y1="55.0" x2="715" y2="55.0" stroke="#a9fef7" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      <text x="721" y="58.0" class="axis">50</text>
+  <text x="35.0" y="248" text-anchor="middle" class="axis">1</text><text x="158.6" y="248" text-anchor="middle" class="axis">3</text><text x="282.3" y="248" text-anchor="middle" class="axis">5</text><text x="405.9" y="248" text-anchor="middle" class="axis">7</text><text x="529.5" y="248" text-anchor="middle" class="axis">9</text><text x="653.2" y="248" text-anchor="middle" class="axis">11</text><text x="715.0" y="248" text-anchor="middle" class="axis">12</text>
+  <path d="M 35.0 160.4 C 45.3 167.2, 76.2 190.4, 96.8 201.2 C 117.4 212.0, 138.0 232.9, 158.6 225.0 C 179.2 217.1, 199.8 168.3, 220.5 153.6 C 241.1 138.9, 261.7 132.1, 282.3 136.6 C 302.9 141.1, 323.5 171.7, 344.1 180.8 C 364.7 189.9, 385.3 189.3, 405.9 191.0 C 426.5 192.7, 447.1 205.2, 467.7 191.0 C 488.3 176.8, 508.9 115.1, 529.5 106.0 C 550.2 96.9, 570.8 144.5, 591.4 136.6 C 612.0 128.7, 632.6 56.7, 653.2 58.4 C 673.8 60.1, 704.7 132.1, 715.0 146.8  L 715.0 225 L 35.0 225 Z" fill="url(#monthlyArea)" stroke="none" />
+  <path d="M 35.0 160.4 C 45.3 167.2, 76.2 190.4, 96.8 201.2 C 117.4 212.0, 138.0 232.9, 158.6 225.0 C 179.2 217.1, 199.8 168.3, 220.5 153.6 C 241.1 138.9, 261.7 132.1, 282.3 136.6 C 302.9 141.1, 323.5 171.7, 344.1 180.8 C 364.7 189.9, 385.3 189.3, 405.9 191.0 C 426.5 192.7, 447.1 205.2, 467.7 191.0 C 488.3 176.8, 508.9 115.1, 529.5 106.0 C 550.2 96.9, 570.8 144.5, 591.4 136.6 C 612.0 128.7, 632.6 56.7, 653.2 58.4 C 673.8 60.1, 704.7 132.1, 715.0 146.8 " fill="none" stroke="#a9fef7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="35.0" cy="160.4" r="3" fill="#a9fef7"><title>2026-12-01: 19 contributions</title></circle><circle cx="96.8" cy="201.2" r="3" fill="#a9fef7"><title>2026-12-02: 7 contributions</title></circle><circle cx="158.6" cy="225.0" r="3" fill="#a9fef7"><title>2026-12-03: 0 contributions</title></circle><circle cx="220.5" cy="153.6" r="3" fill="#a9fef7"><title>2026-12-04: 21 contributions</title></circle><circle cx="282.3" cy="136.6" r="3" fill="#a9fef7"><title>2026-12-05: 26 contributions</title></circle><circle cx="344.1" cy="180.8" r="3" fill="#a9fef7"><title>2026-12-06: 13 contributions</title></circle><circle cx="405.9" cy="191.0" r="3" fill="#a9fef7"><title>2026-12-07: 10 contributions</title></circle><circle cx="467.7" cy="191.0" r="3" fill="#a9fef7"><title>2026-12-08: 10 contributions</title></circle><circle cx="529.5" cy="106.0" r="3" fill="#a9fef7"><title>2026-12-09: 35 contributions</title></circle><circle cx="591.4" cy="136.6" r="3" fill="#a9fef7"><title>2026-12-10: 26 contributions</title></circle><circle cx="653.2" cy="58.4" r="3" fill="#a9fef7"><title>2026-12-11: 49 contributions</title></circle><circle cx="715.0" cy="146.8" r="3" fill="#a9fef7"><title>2026-12-12: 23 contributions</title></circle>
+</svg>

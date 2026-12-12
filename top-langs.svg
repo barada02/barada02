@@ -1,0 +1,68 @@
+<svg width="480" height="250" viewBox="0 0 480 250" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fe428e; }
+    .text { font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; }
+    .bold { font-weight: 600; }
+    .big { font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8d847; }
+    .small { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; opacity: 0.75; }
+  </style>
+  <rect x="0.5" y="0.5" width="479" height="249" rx="10" fill="#141321"/>
+  <text x="25" y="35" class="title">barada02&apos;s Top Languages</text>
+  
+  <g transform="rotate(-90 115 150)">
+    <circle cx="115" cy="150" r="65" fill="none" stroke="#2b2b40" stroke-width="26" />
+    <circle cx="115" cy="150" r="65" fill="none" stroke="#DA5B0B"
+      stroke-width="26" stroke-dasharray="322.305597186778 86.10144777989507"
+      stroke-dashoffset="0"><title>Jupyter Notebook: 78.9%</title></circle><circle cx="115" cy="150" r="65" fill="none" stroke="#3178c6"
+      stroke-width="26" stroke-dasharray="30.678003211778577 377.7290417548945"
+      stroke-dashoffset="-322.305597186778"><title>TypeScript: 7.5%</title></circle><circle cx="115" cy="150" r="65" fill="none" stroke="#3572A5"
+      stroke-width="26" stroke-dasharray="18.679272113153992 389.72777285351907"
+      stroke-dashoffset="-352.9836003985566"><title>Python: 4.6%</title></circle><circle cx="115" cy="150" r="65" fill="none" stroke="#f1e05a"
+      stroke-width="26" stroke-dasharray="11.900551212384194 396.5064937542889"
+      stroke-dashoffset="-371.6628725117106"><title>JavaScript: 2.9%</title></circle><circle cx="115" cy="150" r="65" fill="none" stroke="#663399"
+      stroke-width="26" stroke-dasharray="7.822224317678093 400.584820648995"
+      stroke-dashoffset="-383.5634237240948"><title>CSS: 1.9%</title></circle><circle cx="115" cy="150" r="65" fill="none" stroke="#e34c26"
+      stroke-width="26" stroke-dasharray="6.512770747978409 401.89427421869465"
+      stroke-dashoffset="-391.38564804177287"><title>HTML: 1.6%</title></circle><circle cx="115" cy="150" r="65" fill="none" stroke="#5a5878"
+      stroke-width="26" stroke-dasharray="10.50862617692181 397.89841878975125"
+      stroke-dashoffset="-397.8984187897513"><title>Other: 2.6%</title></circle>
+  </g>
+  <text x="115" y="146" text-anchor="middle" class="big">79%</text>
+  <text x="115" y="166" text-anchor="middle" class="small">Jupyter Not…</text>
+  
+  <g transform="translate(220, 58)">
+    <rect x="0" y="-11" width="12" height="12" rx="3" fill="#DA5B0B"/>
+    <text x="20" class="text">Jupyter Notebook</text>
+    <text x="250" text-anchor="end" class="text bold">78.9%</text>
+  </g>
+  <g transform="translate(220, 84)">
+    <rect x="0" y="-11" width="12" height="12" rx="3" fill="#3178c6"/>
+    <text x="20" class="text">TypeScript</text>
+    <text x="250" text-anchor="end" class="text bold">7.5%</text>
+  </g>
+  <g transform="translate(220, 110)">
+    <rect x="0" y="-11" width="12" height="12" rx="3" fill="#3572A5"/>
+    <text x="20" class="text">Python</text>
+    <text x="250" text-anchor="end" class="text bold">4.6%</text>
+  </g>
+  <g transform="translate(220, 136)">
+    <rect x="0" y="-11" width="12" height="12" rx="3" fill="#f1e05a"/>
+    <text x="20" class="text">JavaScript</text>
+    <text x="250" text-anchor="end" class="text bold">2.9%</text>
+  </g>
+  <g transform="translate(220, 162)">
+    <rect x="0" y="-11" width="12" height="12" rx="3" fill="#663399"/>
+    <text x="20" class="text">CSS</text>
+    <text x="250" text-anchor="end" class="text bold">1.9%</text>
+  </g>
+  <g transform="translate(220, 188)">
+    <rect x="0" y="-11" width="12" height="12" rx="3" fill="#e34c26"/>
+    <text x="20" class="text">HTML</text>
+    <text x="250" text-anchor="end" class="text bold">1.6%</text>
+  </g>
+  <g transform="translate(220, 214)">
+    <rect x="0" y="-11" width="12" height="12" rx="3" fill="#5a5878"/>
+    <text x="20" class="text">Other</text>
+    <text x="250" text-anchor="end" class="text bold">2.6%</text>
+  </g>
+</svg>
