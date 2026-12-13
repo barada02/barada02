@@ -116,6 +116,6 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
+<img src="koi-pond.svg" width="100%"/>
 
 </div>

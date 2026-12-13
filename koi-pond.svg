@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 220" width="100%" height="220" role="img" aria-label="Animated koi pond">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cdeef7"/>
+      <stop offset="55%" stop-color="#8fd0e3"/>
+      <stop offset="100%" stop-color="#4f93b8"/>
+    </linearGradient>
+    <linearGradient id="koiOrange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff7b3d"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ff7b3d"/>
+    </linearGradient>
+    <linearGradient id="koiBlack" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2b2b2b"/>
+      <stop offset="45%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ff9a3d"/>
+    </linearGradient>
+    <linearGradient id="koiWhite" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffc26b"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .ripple { animation: rippleFade 4s ease-out infinite; transform-origin: center; }
+    @keyframes rippleFade {
+      0%   { opacity: 0.45; r: 3; }
+      100% { opacity: 0;    r: 28; }
+    }
+    .shimmer { animation: shimmerDrift 9s ease-in-out infinite alternate; }
+    @keyframes shimmerDrift {
+      0%   { transform: translateX(0); }
+      100% { transform: translateX(24px); }
+    }
+  </style>
+
+  <rect width="1200" height="220" fill="url(#water)"/>
+
+  <g class="shimmer" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2" fill="none">
+    <path d="M0,30 C150,10 300,50 450,30 C600,10 750,50 900,30 C1050,10 1150,30 1200,20"/>
+    <path d="M0,195 C150,175 300,210 450,195 C600,175 750,210 900,195 C1050,175 1150,195 1200,185"/>
+  </g>
+
+  <circle class="ripple" cx="230" cy="95" r="3" fill="none" stroke="#ffffff" stroke-width="1.4" style="animation-delay:0s"/>
+  <circle class="ripple" cx="710" cy="150" r="3" fill="none" stroke="#ffffff" stroke-width="1.4" style="animation-delay:1.4s"/>
+  <circle class="ripple" cx="960" cy="65" r="3" fill="none" stroke="#ffffff" stroke-width="1.4" style="animation-delay:2.8s"/>
+
+  <ellipse cx="110" cy="172" rx="24" ry="9" fill="#3f8f5e" opacity="0.8"/>
+  <ellipse cx="1045" cy="52" rx="20" ry="7" fill="#3f8f5e" opacity="0.8"/>
+
+  <path id="path1" d="M100,110 C300,60 450,170 650,110 C850,50 1000,160 1100,100 C1000,40 850,150 650,90 C450,150 300,40 100,110 Z" fill="none"/>
+  <path id="path2" d="M1100,60 C900,130 700,20 500,90 C300,150 150,60 80,120 C150,180 300,90 500,150 C700,80 900,180 1100,60 Z" fill="none"/>
+  <path id="path3" d="M200,180 C400,120 600,200 800,140 C1000,80 1100,160 1150,130 C1100,90 1000,170 800,110 C600,170 400,90 200,180 Z" fill="none"/>
+
+  <g>
+    <path d="M-2,0 C-2,-9 11,-15 27,-10 C35,-7 35,7 27,10 C11,15 -2,9 -2,0 Z M-2,0 L-17,-11 L-12,0 L-17,11 Z"
+          fill="url(#koiOrange)" stroke="#d9541a" stroke-width="0.6"/>
+    <circle cx="19" cy="-2" r="3.5" fill="#ff5a1a" opacity="0.6"/>
+    <animateMotion dur="14s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#path1" xlink:href="#path1"/>
+    </animateMotion>
+  </g>
+
+  <g>
+    <path d="M-2,0 C-2,-8 9,-13 23,-9 C30,-6 30,6 23,9 C9,13 -2,8 -2,0 Z M-2,0 L-14,-9 L-10,0 L-14,9 Z"
+          fill="url(#koiBlack)" stroke="#111111" stroke-width="0.5"/>
+    <animateMotion dur="18s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#path2" xlink:href="#path2"/>
+    </animateMotion>
+  </g>
+
+  <g>
+    <path d="M-2,0 C-2,-7 7,-11 19,-8 C25,-5 25,5 19,8 C7,11 -2,7 -2,0 Z M-2,0 L-12,-8 L-9,0 L-12,8 Z"
+          fill="url(#koiWhite)" stroke="#d99a3d" stroke-width="0.5"/>
+    <animateMotion dur="11s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#path3" xlink:href="#path3"/>
+    </animateMotion>
+  </g>
+</svg>
