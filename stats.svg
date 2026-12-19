@@ -1,0 +1,32 @@
+<svg width="400" height="215" viewBox="0 0 400 215" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #fe428e; }
+    .text { font: 400 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; }
+    .bold { font-weight: 600; }
+    .big { font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8d847; }
+    .small { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #a9fef7; opacity: 0.75; }
+  </style>
+  <rect x="0.5" y="0.5" width="399" height="214" rx="10" fill="#141321"/>
+  <text x="25" y="35" class="title">barada02&apos;s GitHub Stats</text>
+  
+  <g transform="translate(0, 60)">
+    <text x="25" class="text">⭐&#160;&#160;Total Stars Earned:</text>
+    <text x="330" text-anchor="end" class="text bold">44</text>
+  </g>
+  <g transform="translate(0, 92)">
+    <text x="25" class="text">🟢&#160;&#160;Total Commits:</text>
+    <text x="330" text-anchor="end" class="text bold">2.7k</text>
+  </g>
+  <g transform="translate(0, 124)">
+    <text x="25" class="text">🔀&#160;&#160;Total Pull Requests:</text>
+    <text x="330" text-anchor="end" class="text bold">239</text>
+  </g>
+  <g transform="translate(0, 156)">
+    <text x="25" class="text">❗&#160;&#160;Total Issues:</text>
+    <text x="330" text-anchor="end" class="text bold">0</text>
+  </g>
+  <g transform="translate(0, 188)">
+    <text x="25" class="text">📦&#160;&#160;Contributed to (last year):</text>
+    <text x="330" text-anchor="end" class="text bold">60</text>
+  </g>
+</svg>
