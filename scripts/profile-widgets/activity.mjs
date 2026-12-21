@@ -1,5 +1,5 @@
 import { escapeXml } from './svg.mjs';
-import { theme, heatLevels } from './theme.mjs';
+import { theme, graphTheme, heatLevels } from './theme.mjs';
 import { monthlyTotals, smoothPath } from './chart-utils.mjs';
 
 const CELL = 11;
@@ -63,25 +63,25 @@ function chartLayer(weeks, { left, top, width, height }) {
     .map((f) => {
       const y = top + height - f * height;
       const val = Math.round(f * niceMax);
-      return `<line x1="${left}" y1="${y.toFixed(1)}" x2="${left + width}" y2="${y.toFixed(1)}" stroke="${theme.text}" stroke-opacity="0.15" stroke-dasharray="2 3" />
+      return `<line x1="${left}" y1="${y.toFixed(1)}" x2="${left + width}" y2="${y.toFixed(1)}" stroke="${graphTheme.text}" stroke-opacity="0.15" stroke-dasharray="2 3" />
       <text x="${left + width + 6}" y="${(y + 3).toFixed(1)}" class="axis">${val}</text>`;
     })
     .join('');
 
   const dots = points
-    .map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="2.5" fill="${theme.text}" />`)
+    .map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="2.5" fill="${graphTheme.text}" />`)
     .join('');
 
   return `
   <defs>
     <linearGradient id="activityArea" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="${theme.title}" stop-opacity="0.5" />
-      <stop offset="100%" stop-color="${theme.title}" stop-opacity="0" />
+      <stop offset="0%" stop-color="${graphTheme.title}" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="${graphTheme.title}" stop-opacity="0" />
     </linearGradient>
   </defs>
   ${gridLines}
   <path d="${area}" fill="url(#activityArea)" stroke="none" />
-  <path d="${line}" fill="none" stroke="${theme.text}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="${line}" fill="none" stroke="${graphTheme.text}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
   ${dots}`;
 }
 
@@ -99,9 +99,9 @@ export function renderActivity({ login, weeks }) {
 
   return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${theme.title}; }
-    .small { font: 400 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${theme.text}; opacity: 0.6; }
-    .axis { font: 400 9px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${theme.text}; opacity: 0.6; }
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${graphTheme.title}; }
+    .small { font: 400 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${graphTheme.text}; opacity: 0.6; }
+    .axis { font: 400 9px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${graphTheme.text}; opacity: 0.6; }
   </style>
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="10" fill="${theme.bg}"/>
   <text x="25" y="30" class="title">${escapeXml(login)}'s Contribution Activity</text>

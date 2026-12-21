@@ -7,5 +7,12 @@ export const theme = {
   barFill: '#fe428e',
 };
 
-// GitHub-style contribution intensity shades, tinted to match the card theme.
-export const heatLevels = ['#1b1a2e', '#512a4a', '#8a2f68', '#c93380', '#fe428e'];
+// Contribution graph palette (ocean): teal heatmap and area, amber line.
+// Used only by activity.mjs and monthly-line.mjs; other cards keep `theme`.
+export const graphTheme = {
+  title: '#2aa9bd',
+  text: '#ffd166',
+};
+
+// GitHub-style contribution intensity shades, tinted to match the graph theme.
+export const heatLevels = ['#0d2b33', '#14505e', '#1d7a8c', '#2aa9bd', '#4fd8e8'];

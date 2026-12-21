@@ -1,5 +1,5 @@
 import { escapeXml } from './svg.mjs';
-import { theme } from './theme.mjs';
+import { theme, graphTheme } from './theme.mjs';
 import { currentMonthDays, smoothPath } from './chart-utils.mjs';
 
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -40,7 +40,7 @@ export function renderMonthlyLine({ login, weeks, now = new Date() }) {
     .map((f) => {
       const y = top + chartHeight - f * chartHeight;
       const val = Math.round(f * niceMax);
-      return `<line x1="${left}" y1="${y.toFixed(1)}" x2="${left + chartWidth}" y2="${y.toFixed(1)}" stroke="${theme.text}" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      return `<line x1="${left}" y1="${y.toFixed(1)}" x2="${left + chartWidth}" y2="${y.toFixed(1)}" stroke="${graphTheme.text}" stroke-opacity="0.12" stroke-dasharray="2 4" />
       <text x="${left + chartWidth + 6}" y="${(y + 3).toFixed(1)}" class="axis">${val}</text>`;
     })
     .join('');
@@ -55,20 +55,20 @@ export function renderMonthlyLine({ login, weeks, now = new Date() }) {
     .join('');
 
   const dots = points
-    .map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3" fill="${theme.text}"><title>${escapeXml(p.date)}: ${p.count} contributions</title></circle>`)
+    .map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3" fill="${graphTheme.text}"><title>${escapeXml(p.date)}: ${p.count} contributions</title></circle>`)
     .join('');
 
   const monthName = MONTH_NAMES[now.getUTCMonth()];
 
   return `<svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${theme.title}; }
-    .axis { font: 400 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${theme.text}; opacity: 0.65; }
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${graphTheme.title}; }
+    .axis { font: 400 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: ${graphTheme.text}; opacity: 0.65; }
   </style>
   <defs>
     <linearGradient id="monthlyArea" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="${theme.title}" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="${theme.title}" stop-opacity="0" />
+      <stop offset="0%" stop-color="${graphTheme.title}" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="${graphTheme.title}" stop-opacity="0" />
     </linearGradient>
   </defs>
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="10" fill="${theme.bg}"/>
@@ -76,7 +76,7 @@ export function renderMonthlyLine({ login, weeks, now = new Date() }) {
   ${gridLines}
   ${dayLabels}
   ${area ? `<path d="${area}" fill="url(#monthlyArea)" stroke="none" />` : ''}
-  <path d="${line}" fill="none" stroke="${theme.text}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="${line}" fill="none" stroke="${graphTheme.text}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
   ${dots}
 </svg>`;
 }
