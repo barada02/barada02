@@ -1,0 +1,24 @@
+<svg width="760" height="260" viewBox="0 0 760 260" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .title { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2aa9bd; }
+    .axis { font: 400 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #ffd166; opacity: 0.65; }
+  </style>
+  <defs>
+    <linearGradient id="monthlyArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2aa9bd" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#2aa9bd" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="259" rx="10" fill="#141321"/>
+  <text x="25" y="35" class="title">barada02's January Contributions</text>
+  <line x1="35" y1="225.0" x2="715" y2="225.0" stroke="#ffd166" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      <text x="721" y="228.0" class="axis">0</text><line x1="35" y1="182.5" x2="715" y2="182.5" stroke="#ffd166" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      <text x="721" y="185.5" class="axis">15</text><line x1="35" y1="140.0" x2="715" y2="140.0" stroke="#ffd166" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      <text x="721" y="143.0" class="axis">30</text><line x1="35" y1="97.5" x2="715" y2="97.5" stroke="#ffd166" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      <text x="721" y="100.5" class="axis">45</text><line x1="35" y1="55.0" x2="715" y2="55.0" stroke="#ffd166" stroke-opacity="0.12" stroke-dasharray="2 4" />
+      <text x="721" y="58.0" class="axis">60</text>
+  <text x="35.0" y="248" text-anchor="middle" class="axis">1</text><text x="715.0" y="248" text-anchor="middle" class="axis">2</text>
+  <path d="M 35.0 91.8 C 148.3 85.7, 601.7 61.1, 715.0 55.0  L 715.0 225 L 35.0 225 Z" fill="url(#monthlyArea)" stroke="none" />
+  <path d="M 35.0 91.8 C 148.3 85.7, 601.7 61.1, 715.0 55.0 " fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="35.0" cy="91.8" r="3" fill="#ffd166"><title>2027-01-01: 47 contributions</title></circle><circle cx="715.0" cy="55.0" r="3" fill="#ffd166"><title>2027-01-02: 60 contributions</title></circle>
+</svg>
